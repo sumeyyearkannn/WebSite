@@ -1,5 +1,5 @@
 <template>
-    <HelloComp></HelloComp>
+    <LoginExampleComp></LoginExampleComp>
 </template>
 <script setup>
 </script>
