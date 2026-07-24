@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Etek",
+    "category": "Alt Giyim",
+    "count": 3,
+    "price": 450
+  },
+  {
+    "id": 2,
+    "name": "Pantalon",
+    "category": "Alt Giyim",
+    "count": 4,
+    "price": 750
+  },
+  {
+    "id": 3,
+    "name": "Elbise",
+    "category": "Ust Giyim",
+    "count": 10,
+    "price": 1200
+  }
+]

@@ -1,5 +1,4 @@
 <template>
-    <LoginExampleComp></LoginExampleComp>
+  <!-- Ana sayfa sadece login componentini cagirir. -->
+  <LoginForm />
 </template>
-<script setup>
-</script>
